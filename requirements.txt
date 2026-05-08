@@ -1,0 +1,14 @@
+# Core deps required to import the package and run unit tests
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+pillow>=10.0
+
+# Heavy deps required to run training (Colab installs these automatically)
+torch>=2.0
+torchvision>=0.15
+
+# Plotting / dashboard (week 2)
+matplotlib>=3.7
+seaborn>=0.12
+streamlit>=1.30
